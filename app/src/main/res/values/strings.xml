@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">HB Wallpaper</string>
+    <string name="app_tagline">100% Free HD &amp; 4K Anime Wallpapers</string>
+    <string name="wallpaper_service_label">HB Wallpaper Live</string>
+    <string name="wallpaper_service_description">High-HD and 4K anime wallpaper live service.</string>
+    <string name="badge_all_unlocked">100% Free</string>
+    <string name="nav_discover">Home</string>
+    <string name="nav_create">Categories</string>
+    <string name="nav_live">Apply</string>
+    <string name="nav_access">Favorites</string>
+    <string name="action_apply_lock">Set Lock Screen</string>
+    <string name="action_apply_home">Set Home Screen</string>
+    <string name="action_apply_both">Set Both Screens</string>
+    <string name="action_save_preset">Save</string>
+    <string name="action_customize">Customize</string>
+    <string name="action_pick_photo">Import HD/4K Image</string>
+    <string name="msg_still_applied">Wallpaper applied successfully</string>
+    <string name="msg_still_failed">Could not apply wallpaper on this device</string>
+    <string name="msg_preset_saved">Saved to your favorites</string>
+</resources>

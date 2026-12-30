@@ -1,0 +1,8 @@
+{
+  "name": "Remix DepthX",
+  "description": "Depth-effect live clock wallpapers with real-time parallax, custom typography, and photo masking — all unlocked forever with no subscription.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
